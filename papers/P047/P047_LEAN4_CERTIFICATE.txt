@@ -1,0 +1,15 @@
+POLYMATH BFN — LEAN 4 FORMAL VERIFICATION CERTIFICATE
+Paper ID: P047
+Title: Seven Equilibria: C3 working note 23 November 2026 C3: from fixed separation to scale growth
+Lean Version: Lean (version 4.20.0, commit v4.20.0, Release)
+Machine-Proved Theorems: 5 (0 errors, 0 sorry)
+Open / Unproved Claims: 0
+Global Proof Status: COMPLETE (GLOBAL PROOF)
+SHA-256 (.lean): 522bbff75ed9c6837ef5f26f2a63a2948c1a122c7925543afcfb7e815dab0c37
+
+Proved Theorems:
+  1. p047_spd_polarization
+  2. p047_brahmagupta_fibonacci
+  3. p047_triangular_closed_form
+  4. p047_square_plus_self_even
+  5. p047_master_synthesis

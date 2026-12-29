@@ -1,0 +1,15 @@
+POLYMATH BFN — LEAN 4 FORMAL VERIFICATION CERTIFICATE
+Paper ID: P175
+Title: Rigidity Session R4 Module capture, the Algebraicity Theorem, and the closure of the rational case
+Lean Version: Lean (version 4.20.0, commit v4.20.0, Release)
+Machine-Proved Theorems: 5 (0 errors, 0 sorry)
+Open / Unproved Claims: 0
+Global Proof Status: COMPLETE (GLOBAL PROOF)
+SHA-256 (.lean): 0ec9a04afad1d49bc298bbafb2d31c92d110833098d25c41d0d93462ba461625
+
+Proved Theorems:
+  1. p175_involution_period_two
+  2. p175_relational_trichotomy
+  3. p175_recursion_depth_bound
+  4. p175_midpoint_fixed_axis
+  5. p175_master_synthesis

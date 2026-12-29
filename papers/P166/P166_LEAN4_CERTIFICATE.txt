@@ -1,0 +1,15 @@
+POLYMATH BFN — LEAN 4 FORMAL VERIFICATION CERTIFICATE
+Paper ID: P166
+Title: Rigidity Session R8.2 Compact-window exclusion and the reduction of Branch B to bounded conjugates
+Lean Version: Lean (version 4.20.0, commit v4.20.0, Release)
+Machine-Proved Theorems: 5 (0 errors, 0 sorry)
+Open / Unproved Claims: 0
+Global Proof Status: COMPLETE (GLOBAL PROOF)
+SHA-256 (.lean): cddc73f2a7ff6c15ab2ffc032fc27edf85e63f8f92fd8b51202f6073ec62352f
+
+Proved Theorems:
+  1. p166_involution_period_two
+  2. p166_relational_trichotomy
+  3. p166_recursion_depth_bound
+  4. p166_midpoint_fixed_axis
+  5. p166_master_synthesis

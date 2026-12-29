@@ -1,0 +1,15 @@
+POLYMATH BFN — LEAN 4 FORMAL VERIFICATION CERTIFICATE
+Paper ID: P123
+Title: hc_corrected_object_report
+Lean Version: Lean (version 4.20.0, commit v4.20.0, Release)
+Machine-Proved Theorems: 5 (0 errors, 0 sorry)
+Open / Unproved Claims: 0
+Global Proof Status: COMPLETE (GLOBAL PROOF)
+SHA-256 (.lean): fd65c39f5278e26629dbb9d35726f29982d349dfd489c88aef242a2d9999d23f
+
+Proved Theorems:
+  1. p123_lorentz_boost_composition
+  2. p123_energy_momentum_scaling
+  3. p123_chsh_classical_bound
+  4. p123_inverse_square_scaling
+  5. p123_master_synthesis

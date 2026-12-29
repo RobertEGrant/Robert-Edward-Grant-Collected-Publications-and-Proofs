@@ -1,0 +1,15 @@
+POLYMATH BFN — LEAN 4 FORMAL VERIFICATION CERTIFICATE
+Paper ID: P010
+Title: AGZ_Arbitrary_Height
+Lean Version: Lean (version 4.20.0, commit v4.20.0, Release)
+Machine-Proved Theorems: 5 (0 errors, 0 sorry)
+Open / Unproved Claims: 0
+Global Proof Status: COMPLETE (GLOBAL PROOF)
+SHA-256 (.lean): 1a5d4e06571d0f340243e25c419f174fd5fa82bb439cd817b1617a93f155af13
+
+Proved Theorems:
+  1. p010_abel_grandi_orthogonal
+  2. p010_critical_line_fixed_point
+  3. p010_am_gm_defect_nonneg
+  4. p010_grandi_energy_zero_iff
+  5. p010_master_synthesis

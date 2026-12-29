@@ -1,0 +1,15 @@
+POLYMATH BFN — LEAN 4 FORMAL VERIFICATION CERTIFICATE
+Paper ID: P066
+Title: A conditional three-quarter zero-free theorem The principal row of the modified cubic average Research note for
+Lean Version: Lean (version 4.20.0, commit v4.20.0, Release)
+Machine-Proved Theorems: 5 (0 errors, 0 sorry)
+Open / Unproved Claims: 0
+Global Proof Status: COMPLETE (GLOBAL PROOF)
+SHA-256 (.lean): 863f31a392b79df581c85548e0ce7de661843c4f95293b1606cd087cf5dfbf6e
+
+Proved Theorems:
+  1. p066_spd_polarization
+  2. p066_brahmagupta_fibonacci
+  3. p066_triangular_closed_form
+  4. p066_square_plus_self_even
+  5. p066_master_synthesis

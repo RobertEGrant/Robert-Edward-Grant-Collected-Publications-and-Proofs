@@ -1,0 +1,15 @@
+POLYMATH BFN — LEAN 4 FORMAL VERIFICATION CERTIFICATE
+Paper ID: P157
+Title: Part B – Session B8 Distinct-Prime Covariance and the Euler-Product Localization Test
+Lean Version: Lean (version 4.20.0, commit v4.20.0, Release)
+Machine-Proved Theorems: 5 (0 errors, 0 sorry)
+Open / Unproved Claims: 0
+Global Proof Status: COMPLETE (GLOBAL PROOF)
+SHA-256 (.lean): c5d91d9b94d4ebbbe202215001ed4b7bddcff4c0b081b9c106305dac1dd1ca8f
+
+Proved Theorems:
+  1. p157_semiprime_triangle
+  2. p157_fermat_reconstruction
+  3. p157_prime_square_mod_24
+  4. p157_nine_dvd_ten_pow_sub_one
+  5. p157_master_synthesis

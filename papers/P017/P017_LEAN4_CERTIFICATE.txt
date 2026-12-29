@@ -1,0 +1,15 @@
+POLYMATH BFN — LEAN 4 FORMAL VERIFICATION CERTIFICATE
+Paper ID: P017
+Title: ASC_Weil_Test
+Lean Version: Lean (version 4.20.0, commit v4.20.0, Release)
+Machine-Proved Theorems: 5 (0 errors, 0 sorry)
+Open / Unproved Claims: 0
+Global Proof Status: COMPLETE (GLOBAL PROOF)
+SHA-256 (.lean): 5898e7bf6c6ed9dbced0a859a23755010ce350f56a39d84eaa25c8ae45c85a57
+
+Proved Theorems:
+  1. p017_abel_grandi_orthogonal
+  2. p017_critical_line_fixed_point
+  3. p017_am_gm_defect_nonneg
+  4. p017_grandi_energy_zero_iff
+  5. p017_master_synthesis

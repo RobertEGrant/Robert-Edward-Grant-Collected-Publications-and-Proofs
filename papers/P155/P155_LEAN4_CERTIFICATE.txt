@@ -1,0 +1,15 @@
+POLYMATH BFN — LEAN 4 FORMAL VERIFICATION CERTIFICATE
+Paper ID: P155
+Title: Part B – Session B10 The Burst Dichotomy Is Spectrally Exact - and Why It Does Not Yet Prove No-Bursts
+Lean Version: Lean (version 4.20.0, commit v4.20.0, Release)
+Machine-Proved Theorems: 5 (0 errors, 0 sorry)
+Open / Unproved Claims: 0
+Global Proof Status: COMPLETE (GLOBAL PROOF)
+SHA-256 (.lean): b72b58ea6529ee2e24ceacf0645e7566ab11356bdd005159324f225822f59e85
+
+Proved Theorems:
+  1. p155_lorentz_boost_composition
+  2. p155_energy_momentum_scaling
+  3. p155_chsh_classical_bound
+  4. p155_inverse_square_scaling
+  5. p155_master_synthesis

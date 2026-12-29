@@ -1,0 +1,19 @@
+POLYMATH BFN — LEAN 4 FORMAL VERIFICATION CERTIFICATE
+Paper ID: P267
+Title: Reciprocal Boundary Theorem
+Lean Version: Lean (version 4.20.0, commit v4.20.0, Release)
+Machine-Proved Theorems: 9 (0 errors, 0 sorry)
+Open / Unproved Claims: 0
+Global Proof Status: COMPLETE (GLOBAL PROOF)
+SHA-256 (.lean): 180fb04511485488ec89e3011c85e73841bc0a4d41f8ed0375beaf1d536cb9d3
+
+Proved Theorems:
+  1. reciprocal_product_identity
+  2. reciprocal_sum_lower_bound
+  3. reciprocal_boundary_characterization
+  4. reciprocal_difference_factorization
+  5. reciprocal_difference_pos
+  6. reciprocal_sum_diff_pythagorean_identity
+  7. reciprocal_am_hm_bridge
+  8. reciprocal_involution_decomposition
+  9. p267_master_synthesis

@@ -1,0 +1,21 @@
+POLYMATH BFN — LEAN 4 FORMAL VERIFICATION CERTIFICATE
+Paper ID: P257
+Title: Twelve Hermetic Principles REG
+Lean Version: Lean (version 4.20.0, commit v4.20.0, Release)
+Machine-Proved Theorems: 11 (0 errors, 0 sorry)
+Open / Unproved Claims: 0
+Global Proof Status: COMPLETE (GLOBAL PROOF)
+SHA-256 (.lean): bd3adbfce5432a4da837671ae8142ae83e23b7cd8d664d9e4deff0fff799afa8
+
+Proved Theorems:
+  1. law1_monad_recursion
+  2. law2_additive_inversion
+  3. law3_square_root_unity
+  4. law6_irrational_symmetry
+  5. law6_tritone_unique_self_inverse
+  6. law8_golden_ratio_scaling
+  7. law9_harmonic_balance_identity
+  8. law11_reflection_injective
+  9. listSum_negList
+  10. law12_series_cancellation
+  11. p257_master_synthesis

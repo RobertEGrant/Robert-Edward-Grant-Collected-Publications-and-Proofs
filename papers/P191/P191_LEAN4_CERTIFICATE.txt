@@ -1,0 +1,16 @@
+POLYMATH BFN — LEAN 4 FORMAL VERIFICATION CERTIFICATE
+Paper ID: P191
+Title: The Word in Stone The Pyramid Markings, the Descending Sequence 5–4–3–2–1, John Dee’s Hieroglyphic Monad, and Walter Russell’s Cosmology of Rhythmic Return
+Lean Version: Lean (version 4.20.0, commit v4.20.0, Release)
+Machine-Proved Theorems: 6 (0 errors, 0 sorry)
+Open / Unproved Claims: 0
+Global Proof Status: COMPLETE (GLOBAL PROOF)
+SHA-256 (.lean): 09cad2927947f35c38dc0e7dd357f6fa064ccb133ebddbaf6ce0d865162f8747
+
+Proved Theorems:
+  1. descending_five_invariants
+  2. unity_pairing_balance
+  3. general_rhythmic_return_palindrome
+  4. embedded_3_4_5_triad
+  5. rhythmic_return_zero_net_displacement
+  6. p191_master_synthesis

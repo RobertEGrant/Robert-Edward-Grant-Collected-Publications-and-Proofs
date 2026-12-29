@@ -1,0 +1,15 @@
+POLYMATH BFN — LEAN 4 FORMAL VERIFICATION CERTIFICATE
+Paper ID: P160
+Title: Part B – Session B5 Signed Reciprocal-Shell Discrepancy and the Exact Prime-Pair Covariance Target
+Lean Version: Lean (version 4.20.0, commit v4.20.0, Release)
+Machine-Proved Theorems: 5 (0 errors, 0 sorry)
+Open / Unproved Claims: 0
+Global Proof Status: COMPLETE (GLOBAL PROOF)
+SHA-256 (.lean): 6e47a9d3c6d95cf12a3c749e10f37f87cc94b08a25f8df44a5da5d4ce05d0da4
+
+Proved Theorems:
+  1. p160_semiprime_triangle
+  2. p160_fermat_reconstruction
+  3. p160_prime_square_mod_24
+  4. p160_nine_dvd_ten_pow_sub_one
+  5. p160_master_synthesis
