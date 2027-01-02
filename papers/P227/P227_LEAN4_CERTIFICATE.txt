@@ -2,6 +2,7 @@ QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
 Paper ID: P227
 Title: The Alpha-Omega Theorem: A Geometric Derivation of the Fine-Structure Constant α and Gravitational Constant G from the Boundary Skin of the 120-Cell
 Author: Robert Edward Grant (The Institute for Unified Mathematics)
+ORCID: 0009-0005-1792-8854
 Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
 Proved Theorems: 5
 Skipped Steps (sorry): 0

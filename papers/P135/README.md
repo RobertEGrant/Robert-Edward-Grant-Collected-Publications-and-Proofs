@@ -1,6 +1,6 @@
 # P135: Response Identity and Reciprocal-Mode Intertwining of Eulerian–Harmonic Collapse The Right Triangle as the Sum–Product Knowledge Graph, Its Infinite Eulerian Realization, and the Zeta Antiresonance Node September 2026
 
-- **Author:** Robert Edward Grant (The Institute for Unified Mathematics)
+- **Author:** Robert Edward Grant (The Institute for Unified Mathematics) · ORCID [0009-0005-1792-8854](https://orcid.org/0009-0005-1792-8854)
 - **Written Date:** 2026-09
 - **Manuscript Length:** 15 pages
 - **Formal Verification:** Lean (version 4.20.0, commit v4.20.0, Release) · **6 proved theorems** · 0 `sorry` · 0 open gaps

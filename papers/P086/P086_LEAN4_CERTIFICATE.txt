@@ -2,6 +2,7 @@ QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
 Paper ID: P086
 Title: The Three-Clock Chart: A Quarter-Turn Architecture for Life Timing on the Hero’s Journey
 Author: Robert Edward Grant (The Institute for Unified Mathematics)
+ORCID: 0009-0005-1792-8854
 Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
 Proved Theorems: 6
 Skipped Steps (sorry): 0

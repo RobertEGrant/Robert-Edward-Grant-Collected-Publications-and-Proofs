@@ -2,6 +2,7 @@ QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
 Paper ID: P213
 Title: The Harmonic Address of N: How Every Semiprime Encodes Its Factors Through Just Intonation, the Pythagorean Corridor Architecture, and Canonical Mean Ratio Identification A Complete Two-Stage Classification System with Direct Factor Recovery via Canonical q/p Ratios Verified on 139,833 Quasi-Primes
 Author: Robert Edward Grant (The Institute for Unified Mathematics)
+ORCID: 0009-0005-1792-8854
 Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
 Proved Theorems: 5
 Skipped Steps (sorry): 0

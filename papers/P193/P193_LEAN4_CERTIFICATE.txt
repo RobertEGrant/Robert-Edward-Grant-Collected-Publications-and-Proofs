@@ -2,6 +2,7 @@ QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
 Paper ID: P193
 Title: Giza–Rostau as the Terrestrial Prototype of Mount Meru A Comprehensive Comparative Analysis of the Great Pyramid, Mount Kailash and Tanzania’s Mount Meru against Hindu, Jain, Buddhist, Egyptian, Judaic, Christian and Islamic Cosmology — the Mountain and the Cube, Sacred Geography, Stellar Theology, Bull Symbolism, the Blue-Throat Chromatic Threshold, the Mandala and the Tetramorph, the Merkabah and the Cubic Center, the Spiral of Consciousness, the 47-Degree Rectification, the Harmonic Slopes, the World-Circle of the Sites, and the Gateway to the Underworld
 Author: Robert Edward Grant (The Institute for Unified Mathematics)
+ORCID: 0009-0005-1792-8854
 Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
 Proved Theorems: 6
 Skipped Steps (sorry): 0

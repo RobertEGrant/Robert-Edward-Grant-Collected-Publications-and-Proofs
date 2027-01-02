@@ -1,6 +1,6 @@
 # P197: Rapidity Simultaneity and Harmonic Collapse The Reciprocal Involution as Recursion on the Unit Hyperbola
 
-- **Author:** Robert Edward Grant (The Institute for Unified Mathematics)
+- **Author:** Robert Edward Grant (The Institute for Unified Mathematics) · ORCID [0009-0005-1792-8854](https://orcid.org/0009-0005-1792-8854)
 - **Written Date:** 2026-06-20
 - **Manuscript Length:** 28 pages
 - **Formal Verification:** Lean (version 4.20.0, commit v4.20.0, Release) · **6 proved theorems** · 0 `sorry` · 0 open gaps

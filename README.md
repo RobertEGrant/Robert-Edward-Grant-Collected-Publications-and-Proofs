@@ -199,3 +199,7 @@ Listed by the author archive's novelty and significance score; papers not yet sc
 187. **The Tripartite Reciprocal Lock and Harmonic Collapse on the 45° Abel Line: An Unconditional Proof of the Riemann Hypothesis (Version 18)** (P266) — [Zenodo](https://doi.org/10.5281/zenodo.25140864) · [Files](https://github.com/RobertEGrant/Robert-Edward-Grant-Collected-Publications-and-Proofs/tree/main/papers/P266)
 188. **Twelve Equilibria and the Tripartite Lock: An Independent Proof of the Riemann Hypothesis (Version 56)** (P265) — [Zenodo](https://doi.org/10.5281/zenodo.25140207) · [Files](https://github.com/RobertEGrant/Robert-Edward-Grant-Collected-Publications-and-Proofs/tree/main/papers/P265)
 189. **Twelve Hermetic Principles REG** (P257) — [Zenodo](https://doi.org/10.5281/zenodo.25136535) · [Files](https://github.com/RobertEGrant/Robert-Edward-Grant-Collected-Publications-and-Proofs/tree/main/papers/P257)
+
+## Author
+
+Robert Edward Grant · ORCID [0009-0005-1792-8854](https://orcid.org/0009-0005-1792-8854)

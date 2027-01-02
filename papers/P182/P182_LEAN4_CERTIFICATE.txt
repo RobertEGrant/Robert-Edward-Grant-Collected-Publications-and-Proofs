@@ -2,6 +2,7 @@ QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
 Paper ID: P182
 Title: The Nine Generative Means and the Architecture of the Electron Shell A Pythagorean Derivation of the 2n 2 Capacity Law, Subshell Width, and the Octet and 18–Electron Rules
 Author: Robert Edward Grant (The Institute for Unified Mathematics)
+ORCID: 0009-0005-1792-8854
 Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
 Proved Theorems: 5
 Skipped Steps (sorry): 0

@@ -1,6 +1,6 @@
 # P137: Response Identity, Antiresonance Exhaustivity, and Reciprocal Mode Intertwining A Two-Sided Bridge Architecture for the Completed Zeta Response September 2026
 
-- **Author:** Robert Edward Grant (The Institute for Unified Mathematics)
+- **Author:** Robert Edward Grant (The Institute for Unified Mathematics) · ORCID [0009-0005-1792-8854](https://orcid.org/0009-0005-1792-8854)
 - **Written Date:** 2026-09
 - **Manuscript Length:** 11 pages
 - **Formal Verification:** Lean (version 4.20.0, commit v4.20.0, Release) · **5 proved theorems** · 0 `sorry` · 0 open gaps

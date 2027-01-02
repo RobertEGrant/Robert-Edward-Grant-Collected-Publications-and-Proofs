@@ -1,6 +1,6 @@
 # P256: 9th Dimensional Math
 
-- **Author:** Robert Edward Grant (The Institute for Unified Mathematics)
+- **Author:** Robert Edward Grant (The Institute for Unified Mathematics) · ORCID [0009-0005-1792-8854](https://orcid.org/0009-0005-1792-8854)
 - **Formal Verification:** Lean (version 4.20.0, commit v4.20.0, Release) · **8 proved theorems** · 0 `sorry` · 0 open gaps
 - **SHA-256 Digest:** `215b694373cccd0d28d06828775b0fbb515e034fecb60715b4f3902cd2780daf`
 

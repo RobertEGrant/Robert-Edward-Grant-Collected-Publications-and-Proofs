@@ -1,6 +1,6 @@
 # P189: The Si+ -DNA Hypothesis: A Proposed Ionized-Silicon Genetic Architecture and its Polytopal Deep Structure
 
-- **Author:** Robert Edward Grant (The Institute for Unified Mathematics)
+- **Author:** Robert Edward Grant (The Institute for Unified Mathematics) · ORCID [0009-0005-1792-8854](https://orcid.org/0009-0005-1792-8854)
 - **Written Date:** 2026-07-02
 - **Manuscript Length:** 22 pages
 - **Formal Verification:** Lean (version 4.20.0, commit v4.20.0, Release) · **6 proved theorems** · 0 `sorry` · 0 open gaps

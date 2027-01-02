@@ -2,6 +2,7 @@ QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
 Paper ID: P261
 Title: The Tripartite Reciprocal Lock and Eulerian Harmonic Collapse: An Independent Arithmetic-Geometric Proof of the Riemann Hypothesis (Version 17)
 Author: Robert Edward Grant (The Institute for Unified Mathematics)
+ORCID: 0009-0005-1792-8854
 Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
 Proved Theorems: 36
 Skipped Steps (sorry): 0

@@ -1,6 +1,6 @@
 # P180: THE GEOMETRIC PROOF OF PRIME DISTRIBUTION MECHANISM VIA THE EISENSTEIN LATTICE
 
-- **Author:** Robert Edward Grant (The Institute for Unified Mathematics)
+- **Author:** Robert Edward Grant (The Institute for Unified Mathematics) · ORCID [0009-0005-1792-8854](https://orcid.org/0009-0005-1792-8854)
 - **Written Date:** 2025-12
 - **Manuscript Length:** 11 pages
 - **Formal Verification:** Lean (version 4.20.0, commit v4.20.0, Release) · **5 proved theorems** · 0 `sorry` · 0 open gaps

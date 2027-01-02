@@ -2,6 +2,7 @@ QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
 Paper ID: P085
 Title: KING’S CHAMBER / GEOMETRY NOTE 6 November 2026 King’s Chamber: Shaft Geometry and Zodiac Frames A conditional test of the sword hypothesis
 Author: Robert Edward Grant (The Institute for Unified Mathematics)
+ORCID: 0009-0005-1792-8854
 Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
 Proved Theorems: 5
 Skipped Steps (sorry): 0

@@ -2,6 +2,7 @@ QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
 Paper ID: P188
 Title: Relational Geometry A Program for Geometric Information Theory The Signed Relational Triple: Primitive, Trichotomy, and Presentation-Independence Research Memorandum, Version 0.3
 Author: Robert Edward Grant (The Institute for Unified Mathematics)
+ORCID: 0009-0005-1792-8854
 Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
 Proved Theorems: 6
 Skipped Steps (sorry): 0

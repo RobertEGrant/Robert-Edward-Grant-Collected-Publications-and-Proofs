@@ -2,6 +2,7 @@ QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
 Paper ID: P076
 Title: Seven Equilibria at 45 Degrees All-height analysis Mirror amplitudes at arbitrary heights Fourfold equilibrium at 45◦ and the direction of a zeta zero Companion to
 Author: Robert Edward Grant (The Institute for Unified Mathematics)
+ORCID: 0009-0005-1792-8854
 Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
 Proved Theorems: 5
 Skipped Steps (sorry): 0

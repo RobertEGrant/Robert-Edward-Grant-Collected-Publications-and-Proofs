@@ -2,6 +2,7 @@ QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
 Paper ID: P266
 Title: The Tripartite Reciprocal Lock and Harmonic Collapse on the 45° Abel Line: An Unconditional Proof of the Riemann Hypothesis (Version 18)
 Author: Robert Edward Grant (The Institute for Unified Mathematics)
+ORCID: 0009-0005-1792-8854
 Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
 Proved Theorems: 42
 Skipped Steps (sorry): 0

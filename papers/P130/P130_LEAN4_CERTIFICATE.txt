@@ -2,6 +2,7 @@ QUANTUM RESEARCH VAULT — LEAN 4 VERIFICATION CERTIFICATE
 Paper ID: P130
 Title: The Arithmetic Tree Before Zeta Exact Reciprocal, Arithmetic, Monodromy, and Completion Mathematics That Approaches the Riemann Spectrum Without Yet Identifying It R. E. Grant Working Research Draft — August 2026
 Author: Robert Edward Grant (The Institute for Unified Mathematics)
+ORCID: 0009-0005-1792-8854
 Compiler: Lean (version 4.20.0, commit v4.20.0, Release)
 Proved Theorems: 6
 Skipped Steps (sorry): 0

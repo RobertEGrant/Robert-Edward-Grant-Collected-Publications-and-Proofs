@@ -1,6 +1,6 @@
 # P097: Two iHarmonic Mean Triangles
 
-- **Author:** Robert Edward Grant (The Institute for Unified Mathematics)
+- **Author:** Robert Edward Grant (The Institute for Unified Mathematics) · ORCID [0009-0005-1792-8854](https://orcid.org/0009-0005-1792-8854)
 - **Written Date:** 2026-10-13
 - **Manuscript Length:** 3 pages
 - **Formal Verification:** Lean (version 4.20.0, commit v4.20.0, Release) · **5 proved theorems** · 0 `sorry` · 0 open gaps
