@@ -1,6 +1,8 @@
 POLYMATH BFN — LEAN 4 FORMAL VERIFICATION CERTIFICATE
 Paper ID: P155
 Title: Part B – Session B10 The Burst Dichotomy Is Spectrally Exact - and Why It Does Not Yet Prove No-Bursts
+Author: Robert Edward Grant
+ORCID: 0009-0005-1792-8854
 Lean Version: Lean (version 4.20.0, commit v4.20.0, Release)
 Machine-Proved Theorems: 5 (0 errors, 0 sorry)
 Open / Unproved Claims: 0

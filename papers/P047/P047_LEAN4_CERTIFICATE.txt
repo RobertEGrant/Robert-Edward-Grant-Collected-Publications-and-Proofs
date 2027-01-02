@@ -1,6 +1,8 @@
 POLYMATH BFN — LEAN 4 FORMAL VERIFICATION CERTIFICATE
 Paper ID: P047
 Title: Seven Equilibria: C3 working note 23 November 2026 C3: from fixed separation to scale growth
+Author: Robert Edward Grant
+ORCID: 0009-0005-1792-8854
 Lean Version: Lean (version 4.20.0, commit v4.20.0, Release)
 Machine-Proved Theorems: 5 (0 errors, 0 sorry)
 Open / Unproved Claims: 0

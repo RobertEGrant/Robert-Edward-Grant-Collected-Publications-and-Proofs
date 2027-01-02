@@ -1,6 +1,8 @@
 POLYMATH BFN — LEAN 4 FORMAL VERIFICATION CERTIFICATE
 Paper ID: P191
 Title: The Word in Stone The Pyramid Markings, the Descending Sequence 5–4–3–2–1, John Dee’s Hieroglyphic Monad, and Walter Russell’s Cosmology of Rhythmic Return
+Author: Robert Edward Grant
+ORCID: 0009-0005-1792-8854
 Lean Version: Lean (version 4.20.0, commit v4.20.0, Release)
 Machine-Proved Theorems: 6 (0 errors, 0 sorry)
 Open / Unproved Claims: 0
